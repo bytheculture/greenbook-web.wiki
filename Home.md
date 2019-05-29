@@ -39,7 +39,7 @@ After each new release, run website grader and track progress.
 [13 free website and marketing grader tools](https://blog.bannersnack.com/13-free-website-and-marketing-grader-tools/)
 
 ### Production Feedback
-Could add contact page [Formspree](https://formspree.io/) or [Drift](https://www.drift.com/) 
+Contact Page with [Formspree](https://formspree.io/) or [Drift](https://www.drift.com/) will work.
 
 ### Hosting
 **AWS S3 Buckets**
